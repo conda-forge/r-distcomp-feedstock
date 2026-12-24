@@ -3,7 +3,7 @@
 
 package:
   name: r-distcomp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a27d1139de9c10e475c63d9ef0f41d3d276683604136a96ef4430f3fddd9f0f0
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
